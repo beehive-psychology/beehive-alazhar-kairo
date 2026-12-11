@@ -1679,10 +1679,14 @@ img {
   left: 107px;
   right: 107px;
   top: 284px;
+
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 17px;
+
   list-style: none;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .roadmap .step-month {
@@ -6951,4 +6955,146 @@ section.slide.cover {
     width: 100%;
     min-height: 70dvh;
   }
+}
+
+/* ==========================================
+   SLIDE 14 — RAPATKAN CATATAN KE TABEL
+   ========================================== */
+
+.s14 .s14-note {
+  transform: translateY(-65px);
+}
+
+.s14 .s14-tax-note {
+  transform: translateY(-65px);
+}
+
+/* ==========================================
+   SLIDE 16 — EMPAT TAHAP IMPLEMENTASI
+   ========================================== */
+
+.s16 .timeline-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.s16 .timeline-grid > * {
+  min-width: 0;
+}
+
+
+/* ==========================================
+   SLIDE 13 — BAGI HASIL BERTINGKAT (FINAL)
+   ========================================== */
+
+/* Tiga kartu utama */
+.s13-tier-grid {
+  position: absolute;
+  top: 250px;
+  left: 107px;
+  right: 107px;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.s13-tier-card {
+  min-width: 0;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(20, 35, 75, 0.10);
+  box-sizing: border-box;
+}
+
+.s13-tier-card h3 {
+  margin: 0 0 14px;
+  color: #20294b;
+  font-size: 23px;
+  text-align: center;
+}
+
+/* Kotak persentase */
+.s13-tier-bee,
+.s13-tier-azhar {
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.s13-tier-bee {
+  background: #078b50;
+  margin-bottom: 12px;
+}
+
+.s13-tier-azhar {
+  background: #303d91;
+}
+
+.s13-tier-bee strong,
+.s13-tier-azhar strong {
+  display: block;
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+.s13-tier-bee span,
+.s13-tier-azhar span {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.s13-tier-bee p,
+.s13-tier-azhar p {
+  margin: 8px 0 0;
+  font-size: 15px;
+}
+
+/* Catatan pajak dan mekanisme */
+.s13-bottom-info {
+  position: absolute;
+  top: 610px;
+  left: 107px;
+  right: 107px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+/* Tulisan belum termasuk pajak */
+.s13-new-tax {
+  margin: 0;
+  color: #737987;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* Kotak mekanisme */
+.s13-new-mechanism {
+  background: #F1F8F4;
+  border-left: 5px solid #078B50;
+  border-radius: 10px;
+  padding: 16px 22px;
+  box-sizing: border-box;
+}
+
+.s13-new-title {
+  margin: 0 0 6px;
+  color: #078B50;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.s13-new-description {
+  margin: 0;
+  color: #263252;
+  font-size: 15px;
+  line-height: 1.45;
 }
